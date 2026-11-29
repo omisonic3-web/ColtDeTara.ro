@@ -9,3 +9,26 @@
   .gorj-content{max-width:440px}
   .experience-list>a:hover{padding-left:10px}
 }
+
+
+@media(max-width:900px){
+ .inner-hero{padding-left:8%;padding-right:8%;min-height:520px}
+ .inner-hero-orbit{right:-18%;opacity:.8}
+ .editorial-intro-grid{gap:7%}
+}
+@media(max-width:650px){
+ .subpage-header{height:70px;padding:0 7%}
+ .subpage-header .main-nav{top:70px}
+ .subpage-header.is-scrolled .main-nav{top:64px}
+ .inner-hero{min-height:590px;padding:100px 7% 90px}
+ .inner-hero h1{font-size:clamp(45px,11vw,62px);letter-spacing:-1.3px}
+ .inner-hero-orbit{width:380px;height:380px;right:-58%;top:58%;opacity:.65}
+ .inner-hero-index{right:7%;font-size:7px;bottom:25px}
+ .editorial-intro{padding-top:78px;padding-bottom:85px}
+ .editorial-intro-grid{grid-template-columns:1fr;gap:18px;margin-bottom:35px}
+ .editorial-intro-grid h2{font-size:47px}
+ .editorial-cards{grid-template-columns:1fr;gap:10px}
+ .editorial-card{min-height:185px;padding:22px}
+ .editorial-card h3{margin-top:24px}
+ .editorial-note{align-items:flex-start;padding:15px 3px}
+}

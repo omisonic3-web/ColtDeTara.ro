@@ -12,6 +12,7 @@ Platformă turistică editorială dedicată României, cu accent special pe jude
 - `tools/optimize_images.py` — conversie și optimizare fotografii în WebP
 - `docs/IMAGES.md` — reguli pentru fotografii și drepturi de utilizare
 - `docs/IMAGE-CREDITS.md` — registrul creditelor foto
+- `docs/PUBLISH-CLOUDFLARE.md` — pașii pentru publicarea site-ului
 
 ## Previzualizare locală
 Din directorul proiectului:
